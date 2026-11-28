@@ -1,11 +1,11 @@
 cask "clipsay" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "b049cf764a0538f4f0828d9a91cd139845bf83b27a15dc27b49188bdff0943ea",
-         intel: "baaa8c4bc5449b7d788a6682334efa4ce88216f72bfb903de7efc128e07ba0e9"
+  version "0.1.1"
+  sha256 arm:   "0c462d31d1343143429b3a36e3af3e6786383a4a793f146b1a3a03745ab436f1",
+         intel: "bfaa382a5a9af0e9b031a3e8f7a81733cc123cc47f70584c1f561f30f16f957a"
 
-  url "https://clipsay-downloads.anhao.app/releases/#{version}/video-narrator-#{version}-#{arch}.dmg"
+  url "https://clipsay-downloads.anhao.app/releases/#{version}/clipsay-#{version}-#{arch}.dmg"
   name "ClipSay"
   name "剪说"
   desc "AI-powered video commentary editor"
@@ -20,5 +20,5 @@ cask "clipsay" do
 
   depends_on macos: :ventura
 
-  app "剪说.app"
+  app "ClipSay.app"
 end
