@@ -1,28 +1,28 @@
 class HarmonyOps < Formula
   desc "CLI and AI Skill for operating HarmonyOS apps on Huawei AppGallery Connect"
   homepage "https://github.com/anhao/harmony-ops"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/anhao/harmony-ops/releases/download/v0.1.0/harmony-ops-v0.1.0-darwin-arm64.tar.gz"
-      sha256 "dada52a128c1655e09ed60617201314fda3330e4b95ed32b4abe0bf606e9d39f"
+      url "https://github.com/anhao/harmony-ops/releases/download/v0.2.0/harmony-ops-v0.2.0-darwin-arm64.tar.gz"
+      sha256 "c789b62b7c413394510eb8945de6309ed217e73ab4419b2e306197c6b3dea4e5"
     end
     on_intel do
-      url "https://github.com/anhao/harmony-ops/releases/download/v0.1.0/harmony-ops-v0.1.0-darwin-amd64.tar.gz"
-      sha256 "03fe2d771175cbfc1c52cff1c9ebdfe6a673862d727b60b40df0e778280c133f"
+      url "https://github.com/anhao/harmony-ops/releases/download/v0.2.0/harmony-ops-v0.2.0-darwin-amd64.tar.gz"
+      sha256 "c1b0709f95515d44766aad9cff9c7a307c9acb4bb056c780945d17ecd287e1d3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/anhao/harmony-ops/releases/download/v0.1.0/harmony-ops-v0.1.0-linux-arm64.tar.gz"
-      sha256 "2bfc3a848503e0932799c8fa5d93a07ac4c328914d0b49130ca5279efa78b218"
+      url "https://github.com/anhao/harmony-ops/releases/download/v0.2.0/harmony-ops-v0.2.0-linux-arm64.tar.gz"
+      sha256 "a8e236bcf8c79838f885fb4335cb654542239240aa0583d7f22c389810c1a8ea"
     end
     on_intel do
-      url "https://github.com/anhao/harmony-ops/releases/download/v0.1.0/harmony-ops-v0.1.0-linux-amd64.tar.gz"
-      sha256 "60b336982e5452fc5c07c5bf67e109a58444f6471b4514f98906c3c206cc3bc2"
+      url "https://github.com/anhao/harmony-ops/releases/download/v0.2.0/harmony-ops-v0.2.0-linux-amd64.tar.gz"
+      sha256 "f0de349e11f73abf33ca6f95b83700de4198478024f1a32a2d85c6d2405b6472"
     end
   end
 
